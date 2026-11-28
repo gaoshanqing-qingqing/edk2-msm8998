@@ -26,5 +26,10 @@
   CacheMaintenanceLib
   BaseLib
 
+[FixedPcd]
+  gMSM8998PkgTokenSpaceGuid.PcdMipiFrameBufferAddress
+  gMSM8998PkgTokenSpaceGuid.PcdMipiFrameBufferWidth
+  gMSM8998PkgTokenSpaceGuid.PcdMipiFrameBufferHeight
+
 [Depex]
   TRUE
