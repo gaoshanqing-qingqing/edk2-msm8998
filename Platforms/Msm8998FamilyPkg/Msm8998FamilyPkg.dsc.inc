@@ -448,6 +448,7 @@
   EmbeddedPkg/Drivers/VirtualKeyboardDxe/VirtualKeyboardDxe.inf
 
   Platforms/Msm8998FamilyPkg/Drivers/msm8998Dxe/msm8998Dxe.inf
+  Platforms/Msm8998FamilyPkg/Drivers/BootStagePaintDxe/BootStagePaintDxe.inf
   Platforms/Msm8998FamilyPkg/Drivers/SimpleFbDxe/SimpleFbDxe.inf
 
   #

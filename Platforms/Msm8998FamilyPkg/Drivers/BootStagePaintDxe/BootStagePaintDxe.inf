@@ -1,0 +1,30 @@
+# BootStagePaintDxe.inf: 启动阶段可视化调试 (无串口时用帧缓冲涂色定位挂点)
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = BootStagePaintDxe
+  FILE_GUID                      = 4e9a1b2c-3d4e-4f5a-8678-90abcdef1234
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = BootStagePaintEntry
+
+[Sources.common]
+  BootStagePaintDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  ArmPkg/ArmPkg.dec
+  Platforms/Msm8998FamilyPkg/Msm8998FamilyPkg.dec
+
+[LibraryClasses]
+  UefiLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  DebugLib
+  PcdLib
+  CacheMaintenanceLib
+  BaseLib
+
+[Depex]
+  TRUE
