@@ -183,7 +183,6 @@ APRIORI DXE {
     INF EmbeddedPkg/Drivers/VirtualKeyboardDxe/VirtualKeyboardDxe.inf
 
   INF Platforms/Msm8998FamilyPkg/Drivers/msm8998Dxe/msm8998Dxe.inf
-  INF Platforms/Msm8998FamilyPkg/Drivers/BootStagePaintDxe/BootStagePaintDxe.inf
   INF Platforms/Msm8998FamilyPkg/Drivers/SimpleFbDxe/SimpleFbDxe.inf
 
     #
