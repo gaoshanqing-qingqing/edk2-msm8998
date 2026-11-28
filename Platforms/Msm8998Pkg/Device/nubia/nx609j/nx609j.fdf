@@ -225,7 +225,7 @@ APRIORI DXE {
     INF MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe.inf
 
     FILE FREEFORM = 7E374E25-8E01-4FEE-87F2-390C23C606CD {
-        SECTION RAW = Platforms/Msm8998ACPI/nubia/nx609j/dsdt.aml
+        SECTION RAW = Platforms/Msm8998ACPI/xiaomi/sagit/dsdt.aml
         SECTION RAW = Platforms/Msm8998ACPI/Common/build/BGRT.aml
         SECTION RAW = Platforms/Msm8998ACPI/Common/build/CSRT.aml
         SECTION RAW = Platforms/Msm8998ACPI/Common/build/DBG2.aml
